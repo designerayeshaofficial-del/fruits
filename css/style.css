@@ -1,0 +1,367 @@
+body{}
+.header{
+    display: inline-flex;
+    width: 100%;
+}
+.logo{
+    margin-right: 220px;
+}
+.logo img{
+    width: 50px;
+    margin-left: 20px;
+    margin-top: 5px;
+    margin-bottom: 0px;
+}
+.logo h3{
+    font-family: "Fascinate Inline", system-ui;
+    font-size: 35px;
+    margin-left: 71px;
+    color: #F99B10;
+    margin-top: -49px;
+}
+
+
+.menubar{display: inline-flex;margin-left: 115px;}
+.menubar nav{}
+.menubar nav ul{}
+.menubar nav ul li{
+    padding: 10px;
+    margin-right: -4px;
+    display: inline;
+}
+.menubar nav ul li a{
+    font-family: "Gelasio", serif;
+    font-size: 20px;
+    text-decoration: none;
+    color: green;
+    padding: 3px;
+}
+.menubar nav ul li a:hover{
+    color: #F99B10;
+}
+.menubar button{
+    
+    width: 150px;
+    padding: 10px;
+    color: black;
+    background: orange;
+    border: none;
+    margin-top: 10px;
+    border-radius: 10px;
+    font-size: 17px;
+    margin-left: 15px;
+    height: 42px;
+}
+
+
+.hero{
+    width: 100%;
+    border-radius: 20px;
+}
+.banner{
+    display: inline-flex;
+    width: 100%;
+    padding: 10px;
+}
+.contant{
+    width: 600px;
+    height: 330px;
+    margin-left: 25px;
+    margin-right: 25px;
+    background: transparent;
+}
+.contant h1{
+    font-family: "Gelasio", serif;
+    font-size: 40px;
+    color: green;
+    margin-bottom: 0px;
+    text-decoration: none;
+}
+.contant h2{
+    font-family: "Gelasio", serif;
+    margin-top: -3px;
+    font-size: 28px;
+    margin-left: 104px;
+    color: orange;
+}
+.contant p{
+    font-family: "Fredoka", sans-serif;
+    font-size: 19px;
+    text-align: justify;
+    font-style: italic;
+    margin: 0px;
+    margin-bottom: 10px;
+}
+.contant button{
+    width: 226px;
+    padding: 10px;
+    color: #27ab27;
+    background: #ffffff;
+    border-radius: 11px;
+    font-size: 18px;
+    border: none;
+    margin: 0px 20px;
+    border: 2.5px solid #27ab27;
+}
+.contant h3{
+
+    font-size: 25px;
+    margin-top: -11px;
+}
+
+.image{
+    width: 650px;
+    height: 351px;
+    border-radius: 15px;
+}
+.image img{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    border: 3px solid #b1a7a7;
+}
+.contantt{
+    width: 100%;
+    text-align: center;
+    margin-left: 25px;
+    margin-right: 25px;
+    height: 300px;
+}
+.contantt h1{
+    font-family: "Gelasio", serif;
+    font-size: 60px;
+    color: green;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+.contantt h2{
+    font-family: "Gelasio", serif;
+    margin-top: -3px;
+    font-size: 51px;
+    margin-left: 104px;
+    color: orange;
+}
+.contantt p{
+    font-family: "Fredoka", sans-serif;
+    font-size: 40px;
+    text-align: justify;
+    font-style: italic;
+    margin-left: 117px;
+    margin-top: -36px;
+}
+.butam{
+    width: 226px;
+    padding: 10px;
+    color: orangered;
+    background: #ffffff;
+    border-radius: 11px;
+    font-size: 18px;
+    border: none;
+    margin: 20px;
+    border: 2.5px solid orangered;
+    margin: 0px;
+}
+
+.navbar{
+    display: inline-flex;
+}
+.box{
+    margin: 5px 33px;
+    width: 350px;
+    border-radius: 35px;
+    text-align: center;
+    box-shadow: 2px 2px 7px black;
+}
+.box img{
+    width: 100px;
+    margin: 0px 0px;
+    padding-top: 10px;
+}
+.box h1{
+    font-family: "Playfair Display", serif;
+    color: #137913;
+    margin-top: -9px;
+    font-size: 2.8vw;
+}
+.box h3{
+    font-family: "Italianno", cursive;
+    font-weight: 400;
+    margin-top: -15px;
+    font-size: 1.6vw;
+}
+
+.dada{
+    margin-top: 15px;
+    padding: 10px 0px;
+    border-radius: 20px;
+    background: #F9F2E7;
+    box-shadow: 4px -6px 8px #b1a8a8;
+}
+.product{
+    display: inline-flex;
+    margin-bottom: 10px;
+}
+.card{
+    text-align: center;
+    padding-top: 20px;
+    margin-left: 40px;
+}
+.card h1{
+    font-family: "Uncial Antiqua", system-ui;
+    font-size: 4vw;
+    margin-bottom: 0px;
+    text-decoration: none;
+}
+.card h2{
+    color: #F99B10;
+    margin-top: 8px;
+    font-size: 5vw;
+    margin-bottom: 10px;
+}
+.card h3{
+    text-decoration: underline;
+    font-size: 2.5vw;
+    letter-spacing: 5px;
+    margin-bottom: 0px;
+    margin-top: 15px;
+}
+.card p{
+    font-family: "Inter", sans-serif;
+    font-size: 1.3vw;
+    margin-bottom: 0px;
+}
+.card button{
+    width: 100%;
+    padding: 10px;
+    font-size: 1.5vw;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 2px 2px 7px black;
+    background: #ffffff;
+}
+
+.cardd{
+    width: 600px;
+    margin-left: 60px;
+    padding: 35px;
+}
+.cardd img{
+    width: 100%;
+    border-radius: 85px;
+    border: 5px solid #27ab27;
+}
+
+h1{
+    font-family: "Playfair Display", serif;
+    margin: 50px 0px;
+    text-align: center;
+    font-size: 4vw;
+    text-decoration: underline;
+}
+
+.cardnew{
+    display: inline-flex;
+    background: #b9f2b9;
+    padding: 50px 0px;
+    width: 100%;
+}
+.catagory{
+    text-align: center;
+    width: 400px;
+    margin-left: 20px;
+    margin-right: 22px;
+    margin-bottom: -10px;
+    background: #fadfd1;
+    border-radius: 30px;
+    padding: 10px;
+    border: 1px solid orange;
+}
+.catagory h1{
+    font-family: "Uncial Antiqua", system-ui;font-size: 30px;text-decoration: none;
+    color: #ffffff;
+    box-shadow: 3px 4px 5px black;
+    border-radius: 19px;
+    margin: 15px;
+    background: #089f08;
+}
+.catagory button{
+    width: 80%;
+    padding: 12px;
+    font-size: 20px;
+    margin: 10px;
+    border-radius: 50px;
+    background: orange;
+    font-weight: 700;
+}
+.catagory img{
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid black;
+}
+.catagory button:hover{
+  box-shadow: 2px 2px 5px black;  
+}
+
+.footer{
+    width: 100%;
+    display: inline-flex;
+    background: #0f570f;
+    margin-top: 30px;
+    padding: 30px 0px;
+    border-bottom: 1px solid #e0f8dd;
+}
+.footermenu{
+    width: 30%;
+    text-align: center;
+}
+.footermenu h4{
+    font-family: "Fredoka", sans-serif;
+    font-size: 2.4vw;
+    margin: 20px;
+    font-style: italic;
+}
+.footermenu h5{
+    font-family: "Playfair Display", serif;
+    font-size: 1.5vw;
+    margin: 10px;
+}
+.footermenu ul{
+    list-style: none;
+}
+.footermenu ul li{
+    font-family: "Italianno", cursive;
+    font-size: 1.3vw;
+    font-weight: 700;
+}
+.footermenu input{
+    padding: 10px;
+    width: 55%;
+    margin-right: 15px;
+    margin-left: -30px;
+    border: none;
+    border-bottom: 2px solid #fff;
+    color: white;
+    background: #185718;
+}
+.footermenu button{
+    padding: 8px;
+    width: 35%;
+    border-radius: 20px;
+    background: orange;
+    font-size: 15px;
+    border: none;
+}
+
+.footerr{
+    width: 100%;
+    background: #0f570f;
+    margin: 0px;
+    padding: 20px 0px;
+}
+.footermenuu{
+    
+}
+.footermenuu h6{
+    text-align: center;
+    font-size: 1.3vw;
+}
